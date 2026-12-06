@@ -1,0 +1,598 @@
+/* pengaturan umum */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #fff;
+}
+
+/* navbar */
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.navbar-brand {
+    color: #27649b;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #333;
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+.nav-link:hover {
+    color: #27649b;
+}
+
+/* home */
+.home {
+    background: #eef5fb;
+    padding: 150px 0 100px;
+}
+
+.home h1 {
+    color: #27649b;
+    font-size: 42px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.home h5 {
+    margin-bottom: 18px;
+}
+
+.intro {
+    color: #27649b;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.profile-img {
+    width: 260px;
+    height: 330px;
+    border-radius: 16px;
+    object-fit: cover;
+    object-position: top;
+    border: 6px solid #fff;
+}
+
+/* pengaturan section */
+.section {
+    padding: 75px 0;
+}
+
+.section h2 {
+    color: #27649b;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.section p {
+    line-height: 1.8;
+}
+
+.light-section {
+    background: #f4f8fc;
+}
+
+/* garis pendidikan dan pengalaman */
+.timeline-title {
+    color: #27649b;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.timeline {
+    border-left: 3px solid #c9dcee;
+    padding-left: 28px;
+}
+
+.timeline-item {
+    position: relative;
+    background: #fff;
+    padding: 18px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+/* titik di garis */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -37px;
+    top: 24px;
+    width: 16px;
+    height: 16px;
+    background: #27649b;
+    border: 3px solid #f4f8fc;
+    border-radius: 50%;
+}
+
+.timeline-date {
+    display: inline-block;
+    background: #e8f1fa;
+    color: #27649b;
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+}
+
+.timeline-item h6 {
+    color: #27649b;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.timeline-item p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* poin-poin di dalam kartu */
+.timeline-item ul {
+    padding-left: 18px;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.timeline-item li {
+    margin-bottom: 4px;
+}
+
+/* skill */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-list span {
+    background: #e8f1fa;
+    color: #27649b;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* kartu proyek */
+.subtitle {
+    margin-bottom: 25px;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(39,100,155,0.2);
+}
+
+.project-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    background: #dce9f5;
+}
+
+/* gambar kalkulator yang tegak */
+.project-image.app-shot {
+    object-fit: contain;
+    object-position: center;
+    background: linear-gradient(135deg, #e8f1fa, #cfe2f5);
+    padding: 12px;
+}
+
+.project-content {
+    padding: 22px;
+    flex-grow: 1;
+}
+
+.project-content h5 {
+    color: #27649b;
+    font-weight: bold;
+}
+
+.project-content p {
+    font-size: 14px;
+}
+
+.project-content a {
+    color: #27649b;
+    text-decoration: none;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 12px 0;
+}
+
+.project-tags span {
+    background: #e8f1fa;
+    color: #27649b;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+/* slide food stock */
+.app-preview {
+    background: linear-gradient(135deg, #e8f1fa, #cfe2f5);
+    padding: 20px 20px 14px;
+}
+
+.app-preview .carousel-item {
+    text-align: center;
+}
+
+.app-preview .carousel-item img {
+    display: block;
+    height: 340px;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+    object-fit: contain;
+    border: 3px solid #fff;
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    cursor: zoom-in;
+}
+
+.slide-caption {
+    margin: 14px 40px 0;
+}
+
+.slide-caption strong {
+    display: block;
+    color: #27649b;
+    font-size: 15px;
+}
+
+.slide-caption span {
+    display: block;
+    color: #333;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.zoom-hint {
+    margin: 12px 0 0;
+    text-align: center;
+    font-size: 12px;
+    color: #27649b;
+}
+
+.app-preview .carousel-control-prev-icon,
+.app-preview .carousel-control-next-icon {
+    background-color: rgba(39, 100, 155, 0.85);
+    background-size: 50%;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+}
+
+/* layar lebar: slide di kiri, teks di kanan */
+@media (min-width: 992px) {
+    .project-wide {
+        flex-direction: row;
+    }
+
+    .project-wide .app-preview {
+        width: 58%;
+    }
+
+    .project-wide .project-content {
+        width: 42%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+/* kartu sertifikat */
+.certificate-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(39,100,155,0.2);
+}
+
+.certificate-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background: #f7f9fc;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    flex-shrink: 0;
+}
+
+/* kartu yang tidak punya tombol depan belakang dikasih jarak biar sejajar */
+.certificate-card:not([data-belakang]) img {
+    margin-bottom: 52px;
+}
+
+.certificate-card h6 {
+    color: #27649b;
+    font-weight: bold;
+    min-height: 2.6em;
+    margin-bottom: 8px;
+}
+
+.certificate-card p {
+    font-size: 13px;
+}
+
+.certificate-card .cert-org {
+    font-weight: bold;
+    color: #27649b;
+    margin-bottom: 6px;
+}
+
+.certificate-card .cert-desc {
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 14px;
+    flex-grow: 1;
+}
+
+/* tombol perbesar selalu di bawah */
+.btn-perbesar {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* tombol depan belakang */
+.cert-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.cert-toggle button {
+    border: 1px solid #27649b;
+    background: #fff;
+    color: #27649b;
+    font-size: 12px;
+    padding: 4px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.cert-toggle button.aktif {
+    background: #27649b;
+    color: #fff;
+}
+
+/* popup gambar */
+.preview {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 3000;
+}
+
+.preview.show {
+    display: flex;
+}
+
+.preview img {
+    max-width: 100%;
+    max-height: 90vh;
+    border-radius: 8px;
+}
+
+.tutup {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    background: #fff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* kontak */
+#contact .btn {
+    margin: 5px;
+}
+
+/* footer */
+footer {
+    background: #27649b;
+    color: #fff;
+    text-align: center;
+    padding: 22px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* mode gelap */
+body.dark {
+    background: #1e293b;
+    color: #fff;
+}
+
+.dark .navbar,
+.dark .project-card,
+.dark .certificate-card {
+    background: #29384d;
+    color: #fff;
+}
+
+.dark .nav-link {
+    color: #fff;
+}
+
+/* ikon menu hp biar kelihatan */
+.dark .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.dark .home,
+.dark .light-section {
+    background: #26364c;
+}
+
+.dark .home h1,
+.dark .intro,
+.dark .section h2,
+.dark .project-content h5,
+.dark .certificate-card h6,
+.dark .certificate-card .cert-org,
+.dark .navbar-brand,
+.dark .timeline-title,
+.dark .timeline-item h6 {
+    color: #8ec5ff;
+}
+
+.dark .certificate-card .cert-desc {
+    color: #d5deea;
+}
+
+.dark .project-image,
+.dark .project-image.app-shot,
+.dark .certificate-card img,
+.dark .app-preview {
+    background: #344861;
+}
+
+.dark .skills-list span,
+.dark .project-tags span {
+    background: #344861;
+    color: #8ec5ff;
+}
+
+.dark .project-card:hover,
+.dark .certificate-card:hover {
+    box-shadow: 0 12px 28px rgba(0,0,0,0.5);
+}
+
+.dark .project-content a {
+    color: #8ec5ff;
+}
+
+.dark .timeline {
+    border-left-color: #3d5675;
+}
+
+.dark .timeline-item {
+    background: #29384d;
+}
+
+.dark .timeline-item::before {
+    border-color: #26364c;
+}
+
+.dark .timeline-date {
+    background: #344861;
+    color: #8ec5ff;
+}
+
+.dark .slide-caption strong,
+.dark .zoom-hint {
+    color: #8ec5ff;
+}
+
+.dark .slide-caption span {
+    color: #fff;
+}
+
+.dark .cert-toggle button {
+    background: transparent;
+    border-color: #8ec5ff;
+    color: #8ec5ff;
+}
+
+.dark .cert-toggle button.aktif {
+    background: #8ec5ff;
+    color: #1e293b;
+}
+
+/* tampilan hp (taruh paling bawah) */
+@media (max-width: 768px) {
+    .home {
+        text-align: center;
+        padding: 120px 0 65px;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .profile-img {
+        width: 240px;
+        height: 300px;
+        margin-top: 30px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .skills-list {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 650px) {
+    .section h2 {
+        font-size: 26px;
+    }
+
+    .certificate-card img {
+        height: 230px;
+    }
+}
